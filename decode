@@ -1,0 +1,3 @@
+Usage: ./a.out -e <src.bmp> <secret.txt> [stego.bmp]
+       ./a.out -d <stego.bmp> [output_file]
+       ./a.out -d <stego.bmp> <output_file>
